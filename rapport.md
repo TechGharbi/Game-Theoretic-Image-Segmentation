@@ -113,9 +113,3 @@ Les écarts d'ARI **ne sont pas statistiquement significatifs** (p > 0,05). La s
 Le modèle de jeu fournit une segmentation non supervisée, interprétable en termes d'équilibres, avec des performances
 comparables à celles de K-means et de Normalized Cut. Perspectives : descripteurs de texture plus riches,
 contrainte de connexité, élargissement de la grille.
-
-## Références
-
-- M. Pavan et M. Pelillo, *Dominant sets and pairwise clustering*, IEEE TPAMI, 2007.
-- S. Rota Bulò, M. Pelillo et I. M. Bomze, *Graph-based quadratic optimization: a fast evolutionary approach*, CVIU, 2011.
-- P. Arbeláez, M. Maire, C. Fowlkes et J. Malik, *Contour detection and hierarchical image segmentation*, IEEE TPAMI, 2011.
